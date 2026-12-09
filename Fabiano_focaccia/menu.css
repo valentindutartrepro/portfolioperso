@@ -1,0 +1,364 @@
+/* PAGE MENU */
+
+.menu-hero {
+    padding-top: 55px;
+    padding-bottom: 65px;
+}
+
+.back-link {
+    display: inline-block;
+    margin-bottom: 55px;
+    font-size: 14px;
+    font-weight: 700;
+    color: var(--muted-foreground);
+    transition: color 0.2s;
+}
+
+.back-link:hover {
+    color: var(--primary);
+}
+
+.menu-hero h1 {
+    font-family: var(--font-display);
+    font-size: clamp(75px, 12vw, 130px);
+    line-height: 0.9;
+    font-weight: 400;
+    margin: 12px 0 20px;
+}
+
+.menu-hero h1 span {
+    color: var(--primary);
+}
+
+.menu-hero>p {
+    color: var(--muted-foreground);
+    font-size: 17px;
+    max-width: 480px;
+    line-height: 1.7;
+}
+
+
+/* SECTION FOCCACCIAS */
+
+.full-menu-section {
+    padding-top: 35px;
+    padding-bottom: 90px;
+}
+
+.full-menu-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    margin-bottom: 35px;
+    gap: 20px;
+}
+
+.full-menu-heading h2,
+.extras-column h2,
+.formulas-section h2 {
+    font-family: var(--font-display);
+    font-size: 58px;
+    font-weight: 400;
+    line-height: 1;
+}
+
+.category-price {
+    display: flex;
+    align-items: baseline;
+    gap: 8px;
+    color: var(--primary);
+    padding-bottom: 5px;
+}
+
+.category-price strong {
+    font-family: var(--font-display);
+    font-size: 58px;
+    font-weight: 400;
+    line-height: 1;
+}
+
+.category-price span {
+    font-size: 16px;
+    font-weight: 700;
+}
+
+.focaccia-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+}
+
+.focaccia-card {
+    position: relative;
+    background: color-mix(in oklch, white 45%, var(--background));
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 25px;
+    min-height: 205px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    transition: transform 0.2s, border-color 0.2s;
+}
+
+.focaccia-card:hover {
+    transform: translateY(-4px);
+    border-color: var(--primary);
+}
+
+.focaccia-number {
+    color: var(--primary);
+    font-family: var(--font-display);
+    font-size: 20px;
+}
+
+.focaccia-card h3 {
+    font-family: var(--font-display);
+    font-size: 31px;
+    font-weight: 400;
+    margin-top: 5px;
+}
+
+.focaccia-card p {
+    color: var(--muted-foreground);
+    font-size: 13px;
+    line-height: 1.65;
+    margin: 5px 0 20px;
+}
+
+.focaccia-price {
+    margin-top: auto;
+    font-family: var(--font-display);
+    font-size: 23px;
+    color: var(--primary);
+}
+
+/* FORMULES */
+
+.formulas-section {
+    background: var(--secondary);
+    padding: 70px 0;
+}
+
+.formulas-section h2 {
+    margin-bottom: 35px;
+}
+
+.formulas-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.formula-card {
+    background: var(--background);
+    padding: 30px;
+    border-radius: 16px;
+    position: relative;
+}
+
+.formula-card h3 {
+    font-family: var(--font-display);
+    font-size: 27px;
+    font-weight: 400;
+}
+
+.formula-price {
+    font-family: var(--font-display);
+    font-size: 40px;
+    color: var(--primary);
+    margin: 10px 0;
+}
+
+.formula-card p {
+    color: var(--muted-foreground);
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+.featured-formula {
+    border: 2px solid var(--primary);
+}
+
+.formula-tag {
+    display: inline-block;
+    font-size: 10px;
+    font-weight: 800;
+    color: var(--primary);
+    letter-spacing: 1.5px;
+    margin-bottom: 10px;
+}
+
+/* DESSERTS ET FOCACCIAS SUCRÉES */
+
+.extras-section {
+    padding-top: 90px;
+    padding-bottom: 90px;
+}
+
+.extras-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+}
+
+.extras-column {
+    position: relative;
+}
+
+.extras-column h2 {
+    margin-bottom: 10px;
+}
+
+.extras-price {
+    display: inline-block;
+    font-family: var(--font-display);
+    font-size: 35px;
+    color: var(--primary);
+    margin-bottom: 20px;
+}
+
+.simple-item {
+    padding: 17px 0;
+    border-bottom: 1px dashed color-mix(in oklch, var(--foreground) 25%, transparent);
+}
+
+.simple-item h3 {
+    font-family: var(--font-display);
+    font-size: 23px;
+    font-weight: 400;
+}
+
+.simple-item p {
+    color: var(--muted-foreground);
+    font-size: 13px;
+    margin-top: 4px;
+    line-height: 1.6;
+}
+
+/* BOISSONS ET SUPPLEMENTS */
+
+.drinks-section {
+    background: var(--secondary);
+    padding: 80px 0;
+}
+
+.drinks-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 70px;
+}
+
+.drinks-grid h2 {
+    margin-bottom: 25px;
+}
+
+.priced-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 15px;
+    padding: 12px 0;
+    border-bottom: 1px dashed color-mix(in oklch, var(--foreground) 25%, transparent);
+    font-size: 14px;
+}
+
+.priced-item strong {
+    white-space: nowrap;
+    font-weight: 800;
+}
+
+.menu-notes {
+    margin-top: 40px;
+    font-size: 12px;
+    line-height: 1.8;
+    color: var(--muted-foreground);
+}
+
+/* CTA FINAL */
+
+.menu-cta {
+    text-align: center;
+    padding-top: 90px;
+    padding-bottom: 90px;
+}
+
+.menu-cta h2 {
+    font-family: var(--font-display);
+    font-size: 55px;
+    font-weight: 400;
+}
+
+.menu-cta p {
+    color: var(--muted-foreground);
+    margin: 12px 0 25px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 900px) {
+    .focaccia-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .formulas-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 768px) {
+    .menu-hero {
+        padding-top: 30px;
+        padding-bottom: 45px;
+    }
+
+    .back-link {
+        margin-bottom: 40px;
+    }
+
+    .full-menu-heading {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .full-menu-heading h2,
+    .extras-column h2,
+    .formulas-section h2 {
+        font-size: 48px;
+    }
+
+    .focaccia-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .focaccia-card {
+        min-height: auto;
+    }
+
+    .extras-grid,
+    .drinks-grid {
+        grid-template-columns: 1fr;
+        gap: 45px;
+    }
+
+    .extras-section {
+        padding-top: 60px;
+        padding-bottom: 60px;
+    }
+
+    .drinks-section {
+        padding: 60px 0;
+    }
+
+    .menu-cta h2 {
+        font-size: 45px;
+    }
+
+    .category-price strong {
+        font-size: 42px;
+    }
+
+    .category-price span {
+        font-size: 13px;
+    }
+}
