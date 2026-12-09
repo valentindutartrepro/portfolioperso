@@ -560,3 +560,74 @@ h1 span {
     }
 }
 
+
+
+
+/* Mentions légales */
+
+.legal-page {
+    max-width: 900px;
+    padding-top: 60px;
+    padding-bottom: 60px;
+}
+
+.back-link {
+    display: inline-block;
+    color: var(--green);
+    margin-bottom: 55px;
+    font-size: 14px;
+    transition: transform .2s;
+}
+
+.back-link:hover {
+    transform: translateX(-4px);
+}
+
+.legal-header {
+    margin-bottom: 55px;
+}
+
+.legal-header h1 {
+    font-size: clamp(36px, 6vw, 58px);
+    letter-spacing: -2px;
+    margin: 15px 0;
+}
+
+.legal-header h1 span {
+    color: var(--green);
+}
+
+.legal-header p {
+    color: var(--text-secondary);
+}
+
+.legal-section {
+    padding: 28px 0;
+    border-bottom: 1px solid var(--border);
+}
+
+.legal-section h2 {
+    font-size: 20px;
+    margin-bottom: 18px;
+}
+
+.legal-section p,
+.legal-section li {
+    color: var(--text-secondary);
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.legal-section ul {
+    padding-left: 20px;
+}
+
+.legal-section a {
+    color: var(--green);
+}
+
+.legal-footer {
+    padding-top: 30px;
+    color: var(--text-secondary);
+    font-size: 12px;
+}
